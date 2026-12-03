@@ -32,6 +32,9 @@
         "prettier": "^3.10.1"
     },
     "overrides": {
-        "tar": "^7.5.21"
+        "tar": "^8.0.0",
+        "nodemon": {
+            "minimatch": "^11.0.1"
+        }
     }
 }
